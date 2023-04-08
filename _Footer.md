@@ -1,6 +1,15 @@
 # Frequently ask questions
 
-## How can I add a new projector?
+## 
 
+
+
+<details>
+<summary>How can I add a new projector?</summary>
+<br/>
+1. Open the right side menu panel by clicking on the small arrow on the top right or by hitting the "n"-key on the keyboard.
 <img width="1323" alt="Screenshot 2023-04-08 at 12 48 18" src="https://user-images.githubusercontent.com/11357413/230717303-f4e078db-0879-4ca2-beba-09e8f38d6dbf.png">
+2. Click on the "Projector" tab to open the project settings and then click on "New" to creat a new projector.
+<img width="1323" alt="Screenshot 2023-04-08 at 12 48 49" src="https://user-images.githubusercontent.com/11357413/230717463-b17ddd34-0735-478b-af1d-2d6950d8489e.png">
 
+</details>
